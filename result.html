@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>{{ message }}</h1>
+
+    <a href="{{ url_for('home') }}">
+        <button>Home</button>
+    </a>
+
+</div>
+
+</body>
+</html>

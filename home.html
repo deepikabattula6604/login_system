@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Simple Login System</h1>
+
+    <a href="{{ url_for('login') }}">
+        <button>Login</button>
+    </a>
+
+    <a href="{{ url_for('register') }}">
+        <button>Register</button>
+    </a>
+
+</div>
+
+</body>
+</html>
